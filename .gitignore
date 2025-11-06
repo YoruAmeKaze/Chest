@@ -1,0 +1,10 @@
+#系统文件
+.cache/
+.config/
+.vscode/
+AppData/
+Contacts/
+Cookies
+*.swp
+NTUSER.*
+ntuser.*
